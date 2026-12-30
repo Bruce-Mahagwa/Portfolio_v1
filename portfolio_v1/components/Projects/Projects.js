@@ -27,9 +27,9 @@ const project_data_web = [
         live: "https://weglot-germany.vercel.app/"
     },
     {
-        name: "Playback",
+        name: "PlayBack",
         img_project: img_web_7,
-        description: "A music library consisting of curated songs with an intuitive player",
+        description: "A music library consisting of curated songs with an intuitive player made with youtube API",
         github: "https://github.com/Bruce-Mahagwa/playback",
         live: "https://playback-seven.vercel.app/"
     },
