@@ -8,6 +8,7 @@ import img_web_2 from "./images/Thingswelike.jpg"
 import img_web_6 from "./images/weglot_germany.png";
 import img_web_4 from "./images/landing_small.jpg";
 import img_web_5 from "./images/weglot.png";
+import img_web_7 from "./images/playback.png";
 import img_data_1 from "./images/wikimediaarticles.jpg"
 import img_data_2 from "./images/Prosperloan.jpg"
 import img_data_3 from "./images/Exploration_twitter_dataset.jpg"
@@ -25,7 +26,13 @@ const project_data_web = [
         github: "https://github.com/Bruce-Mahagwa/WeglotGermany",
         live: "https://weglot-germany.vercel.app/"
     },
-
+    {
+        name: "Playback",
+        img_project: img_web_7,
+        description: "A music library consisting of curated songs with an intuitive player",
+        github: "https://github.com/Bruce-Mahagwa/playback",
+        live: "https://playback-seven.vercel.app/"
+    },
     {
         name: "Weglot Clone",
         img_project: img_web_5,
